@@ -8,7 +8,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 export const Route = createFileRoute("/checkout/success")({
   head: () => ({
     meta: [
-      { title: "You're on Pro! â€” BeforeYouBuild" },
+      { title: "You're on Pro! — BeforeYouBuild" },
       { name: "robots", content: "noindex" },
     ],
   }),
@@ -75,7 +75,7 @@ function CheckoutSuccess() {
           {/* Heading */}
           <h1 className="text-4xl md:text-5xl font-black tracking-tight mb-4">
             You&apos;re on{" "}
-            <span className="text-gradient-emerald">Pro! ðŸŽ‰</span>
+            <span className="text-gradient-emerald">Pro! 🎉</span>
           </h1>
           <p className="text-muted-foreground text-lg mb-8 leading-relaxed">
             Unlimited validations, PDF exports, and priority AI are now unlocked.
@@ -89,11 +89,11 @@ function CheckoutSuccess() {
             </p>
             <ul className="space-y-3 text-sm">
               {[
-                "âœ… Unlimited idea validations",
-                "âœ… PDF export for every report",
-                "âœ… Saved report history (30 reports)",
-                "âœ… Priority Claude AI model",
-                "âœ… Email support",
+                "✅ Unlimited idea validations",
+                "✅ PDF export for every report",
+                "✅ Saved report history (30 reports)",
+                "✅ Priority Claude AI model",
+                "✅ Email support",
               ].map((item) => (
                 <li key={item} className="text-foreground">
                   {item}
@@ -106,14 +106,14 @@ function CheckoutSuccess() {
           <Link
             to="/app"
             id="go-validate-btn"
-            className="inline-flex items-center gap-2 rounded-xl bg-gradient-emerald px-8 py-4 text-base font-bold text-background shadow-glow hover:opacity-90 hover:shadow-glow-lg transition-all duration-200"
+            className="inline-flex items-center gap-2 rounded-xl bg-gradient-emerald px-8 py-4 text-base font-bold text-background shadow-glow hover:opacity-90 hover:shadow-glow transition-all duration-200"
           >
             Start validating <ArrowRight className="h-5 w-5" />
           </Link>
 
           {session_id && (
             <p className="mt-4 text-xs text-muted-foreground/50">
-              Order ID: {session_id.slice(0, 20)}â€¦
+              Order ID: {session_id.slice(0, 20)}…
             </p>
           )}
         </div>
