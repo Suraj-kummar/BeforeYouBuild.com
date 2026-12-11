@@ -21,7 +21,7 @@ function getStripeClient(): Stripe {
       "STRIPE_SECRET_KEY is not configured. Add it to .env.local — get it from dashboard.stripe.com → Developers → API keys"
     );
   }
-  return new Stripe(secret, { apiVersion: "2026-05-27.dahlia" });
+  return new Stripe(secret, { apiVersion: "2026-11-18.endive" });
 }
 
 // ── Supabase service-role client (for webhook writes) ─────────────────────────
