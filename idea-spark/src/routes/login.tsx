@@ -164,9 +164,9 @@ function Login() {
                 {/* Footer note */}
                 <p className="mt-6 text-xs text-muted-foreground text-center leading-relaxed">
                   By continuing you agree to our{" "}
-                  <a href="#" className="text-primary hover:underline">Terms</a>{" "}
+                  <Link to="/terms" className="text-primary hover:underline">Terms</Link>{" "}
                   and{" "}
-                  <a href="#" className="text-primary hover:underline">Privacy Policy</a>.
+                  <Link to="/privacy" className="text-primary hover:underline">Privacy Policy</Link>.
                 </p>
               </>
             )}
